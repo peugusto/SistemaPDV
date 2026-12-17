@@ -15,7 +15,7 @@ How the system is built and why, told in the STAR format. To install and run it,
 
 ## Situation
 
-Casa Rural is a neighborhood grocery store that ran on paper. Sales, stock and customer tabs were written down by hand.
+Casa Rural is a neighborhood grocery store that runs on paper. Sales, stock and customer tabs are written down by hand.
 
 The store has one counter, one Windows computer and nobody technical on site. The people using the system are busy serving customers, so it had to be simple to operate and hard to break.
 
@@ -84,7 +84,7 @@ Controllers stay simple because they call a DAO like any other method. Blocking 
 
 ### Database
 
-Main tables in daily use:
+Main tables:
 
 ```mermaid
 erDiagram
@@ -287,7 +287,7 @@ The commit case is the hardest one. When the connection drops at that moment, th
 
 ## Result
 
-- **The system replaced paper** for sales and stock at Casa Rural and is in daily use.
+- **The system is being tested with the store**, the last step before it replaces paper for sales and stock.
 - **Sales do not depend on the internet or on the printer.** Both can fail without losing a sale.
 - **Uncertain results are handled explicitly**, instead of inviting the cashier to save the same sale twice.
 - **Installation is a single file.** One offline Windows installer brings Java, MySQL and automatic backup.

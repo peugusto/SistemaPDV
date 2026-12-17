@@ -1,6 +1,6 @@
 # SistemaPDV
 
-A point of sale system for Windows, built in Java for **Casa Rural**, a neighborhood grocery store. It replaced paper: sales, cash register, stock and customer tabs are now in one place.
+A point of sale system for Windows, built in Java for **Casa Rural**, a neighborhood grocery store. It was made to replace paper, bringing sales, cash register, stock and customer tabs into one place. It is currently being tested with the store.
 
 The people at the counter have no technical background. So it works without internet, runs almost entirely from the keyboard, and says what to do when something goes wrong.
 
